@@ -23,6 +23,9 @@ This project analyzes pizza sales data using SQL to understand sales performance
 - JOIN
 - Aggregate Functions
 
+## SQL Query Preview
+
+![Pizza Sales SQL](Screenshot%202026-12-22%20220131.png)
 ## Project File
 The SQL queries used for this analysis are available in `pizza_sales_analysis.sql`.
 
